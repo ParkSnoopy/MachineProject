@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Large Binary
+天猫用户重复购买预测/data/data_format1/test_format1.csv
+天猫用户重复购买预测/data/data_format1/train_format1.csv
+天猫用户重复购买预测/data/data_format1/user_info_format1.csv
+天猫用户重复购买预测/data/data_format1/user_log_format1.csv
+天猫用户重复购买预测/data/sample_submission.csv
